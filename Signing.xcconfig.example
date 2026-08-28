@@ -1,0 +1,6 @@
+// Copy to Signing.xcconfig and put your own Apple Developer Team ID here.
+// Signing.xcconfig is gitignored so the repo stays team-agnostic.
+//
+// Find yours: Xcode › Settings › Accounts › your Apple ID › Team ID column,
+// or run: security find-identity -v -p codesigning
+DEVELOPMENT_TEAM = ABCDE12345

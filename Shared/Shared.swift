@@ -6,7 +6,7 @@ import DeviceActivity
 /// Identifiers shared between the app and every extension.
 /// These must match the App Group + entitlements in project.yml.
 enum FL {
-    static let appGroup = "group.com.hassam.focuslock"
+    static let appGroup = "group.com.usmlewise.focuslock"
 
     enum Key {
         static let blocked      = "blockedSelection"

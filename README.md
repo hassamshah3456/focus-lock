@@ -59,23 +59,33 @@ Features:
 
 ## Setup
 
-1. **Set your team and bundle prefix.** Open `project.yml` and replace every
-   `com.hassam` with your own reverse-domain prefix, and every
-   `group.com.hassam.focuslock` with a matching App Group id. Then:
+1. **Point it at your Apple team.**
 
    ```bash
-   brew install xcodegen     # once
-   cd FocusLock
+   brew install xcodegen              # once
+   git clone https://github.com/hassamshah3456/focus-lock.git
+   cd focus-lock
+   cp Signing.xcconfig.example Signing.xcconfig
+   ```
+
+   Put your Team ID in `Signing.xcconfig`. It is gitignored, so the repo stays
+   team-agnostic. If you are not on the `com.usmlewise` prefix, also swap it in
+   `project.yml` (both the bundle IDs and the App Group) and in
+   `Shared/Shared.swift`, where the App Group id is repeated.
+
+   ```bash
    xcodegen generate
    open FocusLock.xcodeproj
    ```
 
 2. **Register the identifiers** in your Apple Developer account:
-   - The App Group (`group.…focuslock`)
-   - The **Family Controls** capability on the app and on the Monitor, Shield and
-     ShieldAction extension identifiers
+   - The App Group (`group.com.usmlewise.focuslock`)
+   - The **Family Controls** capability on the app and on the Monitor, Shield
+     and ShieldAction App IDs
 
-3. **Pick your team** in Xcode under Signing & Capabilities for all five targets.
+3. **Sign in to Xcode** under Settings › Accounts with an Apple ID that belongs
+   to that team. Automatic signing cannot create profiles without it — this is
+   the step that produces `No Account for Team` if it is skipped.
 
 4. **Build to your iPhone**, open the app, and tap *Allow Screen Time access*.
 
