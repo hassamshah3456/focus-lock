@@ -1,0 +1,132 @@
+[
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?youtube\\.com/shorts",
+      "resource-type": [
+        "document"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "ytd-reel-shelf-renderer, ytm-reel-shelf-renderer, ytd-rich-shelf-renderer[is-shorts], ytd-reel-item-renderer, ytd-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer[aria-label='Shorts'], ytm-pivot-bar-item-renderer:has([aria-label='Shorts']), a[href^='/shorts'], a[title='Shorts'], [is-shorts]"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*youtube.com",
+        "*youtube-nocookie.com"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?instagram\\.com/reels?/",
+      "resource-type": [
+        "document"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href='/reels/'], a[href^='/reels/'], a[href*='/reels/audio/'], a:has(svg[aria-label='Reels']), div[role='tablist'] a[href*='/reels'], svg[aria-label='Reels'], article:has(a[href*='/reel/'])"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*instagram.com"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?facebook\\.com/(reel|reels|watch)",
+      "resource-type": [
+        "document"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href*='/reel/'], a[href^='/reel'], a[aria-label='Reels'], div[aria-label='Reels'], a[aria-label='Video'], div[data-pagelet*='Reels'], div[data-pagelet*='VideoChaining']"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*facebook.com",
+        "*m.facebook.com"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?tiktok\\.com/",
+      "resource-type": [
+        "document"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?snapchat\\.com/(spotlight|discover|lens|add)",
+      "resource-type": [
+        "document"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href*='/spotlight'], a[href*='/discover'], [aria-label='Spotlight'], [aria-label='Stories'], [aria-label='Discover']"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*snapchat.com"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href*='/i/videos'], a[href$='/video'], div[data-testid='ScrollSnap-List']"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*twitter.com",
+        "*x.com"
+      ]
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "shreddit-player-placeholder, a[href*='/r/popular/comments/'][data-post-click-location='video']"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "*reddit.com"
+      ]
+    }
+  }
+]
